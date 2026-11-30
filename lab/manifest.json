@@ -3,7 +3,7 @@
   "channel": "lab",
   "keyid": "cu-lab-2026-01",
   "expires": "2027-06-01T00:00:00Z",
-  "version_monotonic": 2,
+  "version_monotonic": 4,
   "generated_at": "2026-11-29T20:00:00Z",
   "publisher": "Henergy / CU Deploy (LAB)",
   "releases": [
@@ -502,6 +502,189 @@
           "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/lab/cu-erp-bundle-16.0.0-lab.3.tar.gz",
           "sha256": "ddb0ddf03e523d9e29ae8cca23a5825d567b082a558439a1c8f54ae44d7d7df4",
           "size_bytes": 3234
+        }
+      ]
+    },
+    {
+      "app_layout": "d024",
+      "version": "16.0.0-lab.5",
+      "published_at": "2026-11-29T20:00:00Z",
+      "image": {
+        "ref": "ghcr.io/renlinx-gt/erpnext",
+        "digest": "sha256:5124ea20298b215c4dbffad686f5f3ac29266153e004d0912cdf8c2f860864ec"
+      },
+      "service_images": {
+        "mariadb": {
+          "ref": "mariadb:11.8",
+          "digest": "sha256:f16d7a344413e519dff518f27bdb221388f84b0d274c97c4fb5f2cb0dc1b34fa"
+        },
+        "redis": {
+          "ref": "redis:8.6-alpine",
+          "digest": "sha256:ac2da09bc822f325a9f68f533120b86fa39c1b8db46b3aa7c1bbea7fdfd4fcba"
+        },
+        "traefik": {
+          "ref": "traefik:v3.7",
+          "digest": "sha256:0f6150202bc1fed72a7bd2107460eaa510e5b8a905f3fdb5b84f2c8619c33368"
+        }
+      },
+      "upstream": {
+        "frappe": {
+          "repo": "https://github.com/frappe/frappe",
+          "ref": "v16.55.2",
+          "commit": "3d1284c5fdb52207a516a49bbf2fd186cb43b3ab"
+        },
+        "erpnext": {
+          "repo": "https://github.com/frappe/erpnext",
+          "ref": "v16.54.0",
+          "commit": "495380b59c8701629f25089bd3807e6ddf7f26c6"
+        },
+        "core_patches": [],
+        "attestation": {
+          "tree_hash": "5124ea20298b215c4dbffad686f5f3ac29266153e004d0912cdf8c2f860864ec",
+          "build_ref": "ghcr.io/renlinx-gt/erpnext:16-d024-lab2"
+        }
+      },
+      "apps": {
+        "frappe": {
+          "version": "16.55.2",
+          "repo": "https://github.com/frappe/frappe",
+          "commit": "3d1284c5fdb52207a516a49bbf2fd186cb43b3ab"
+        },
+        "erpnext": {
+          "version": "16.54.0",
+          "repo": "https://github.com/frappe/erpnext",
+          "commit": "495380b59c8701629f25089bd3807e6ddf7f26c6"
+        },
+        "hrms": {
+          "version": "16.53.1",
+          "repo": "https://github.com/frappe/hrms",
+          "commit": "3b7f8f2854a06fb9eb4d2785e20ddaf8ad750980"
+        },
+        "crm": {
+          "version": "16.0.2",
+          "repo": "https://github.com/frappe/crm",
+          "commit": "19786bf033b62c9e686713234ca54d10f612a8af"
+        },
+        "helpdesk": {
+          "version": "16.1.0",
+          "repo": "https://github.com/frappe/helpdesk",
+          "commit": "e326986329341c803dd4bf094322670ad0591ca5"
+        },
+        "lms": {
+          "version": "16.1.0",
+          "repo": "https://github.com/frappe/lms",
+          "commit": "bab30db8a91543b9196c2fe76d635279cae3a918"
+        },
+        "wiki": {
+          "version": "3.4.0",
+          "repo": "https://github.com/frappe/wiki",
+          "commit": "c2b5daafcf391af6d909a466018feaea686ec448"
+        },
+        "raven": {
+          "version": "2.6.3",
+          "repo": "https://github.com/The-Commit-Company/raven",
+          "commit": "1771d07e04337d083973f518a938b1c60afa25c6"
+        },
+        "core": {
+          "version": "0.1.0-lab.2",
+          "repo": "https://github.com/renlinx-gt/core",
+          "commit": "e4c4607bc8773b17908f0a1abc4ddc0f1777e1cf"
+        },
+        "sat_gt": {
+          "version": "0.1.0-lab.2",
+          "repo": "https://github.com/renlinx-gt/sat_gt",
+          "commit": "55e5b6323b719da248f00f5b146575119a9663cc"
+        },
+        "fel_gt": {
+          "version": "0.1.0-lab.2",
+          "repo": "https://github.com/renlinx-gt/fel_gt",
+          "commit": "d89cf5bccb1fd185fb8e58ed35f010a9b1d27191"
+        }
+      },
+      "profiles": {
+        "erp_integral": {
+          "label": "ERP Integral D-024",
+          "apps": [
+            "erpnext",
+            "hrms",
+            "crm",
+            "helpdesk",
+            "raven",
+            "core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "install_order": [
+            "erpnext",
+            "hrms",
+            "crm",
+            "helpdesk",
+            "raven",
+            "core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "default_mode": "erp_integral"
+        },
+        "contabilidad_fiscal": {
+          "label": "Contabilidad Fiscal D-024",
+          "apps": [
+            "erpnext",
+            "raven",
+            "core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "install_order": [
+            "erpnext",
+            "raven",
+            "core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "default_mode": "contabilidad_fiscal"
+        }
+      },
+      "compatibility": {
+        "upgrade_from": [
+          "16.0.0-lab.1",
+          "16.0.0-lab.2"
+        ],
+        "min_manager_version": "0.3.3",
+        "migration_rules": {
+          "require_test_mirror": true,
+          "require_snapshot_a": true,
+          "require_external_backup": true,
+          "neutralize_test_mirror": true
+        }
+      },
+      "requirements": {
+        "min_ram_mb": 4096,
+        "recommended_ram_mb": 8192,
+        "min_disk_gb": 20,
+        "architectures": [
+          "amd64"
+        ]
+      },
+      "host_requirements": {
+        "os": [
+          "ubuntu"
+        ],
+        "architectures": [
+          "amd64"
+        ],
+        "min_docker_engine": "24.0.0",
+        "min_compose": "2.20.0",
+        "min_ram_mb": 4096,
+        "min_disk_gb": 20
+      },
+      "bundle_sha256": "31780b19ab3589d32b9e75bc61b6c2abdb62a44228f451f2828ebb7a7f00f38b",
+      "artifacts": [
+        {
+          "name": "cu-erp-bundle-16.0.0-lab.5.tar.gz",
+          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/lab/cu-erp-bundle-16.0.0-lab.5.tar.gz",
+          "sha256": "31780b19ab3589d32b9e75bc61b6c2abdb62a44228f451f2828ebb7a7f00f38b",
+          "size_bytes": 3346
         }
       ]
     }
