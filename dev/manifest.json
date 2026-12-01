@@ -3,17 +3,17 @@
   "channel": "dev",
   "keyid": "cu-lab-2026-01",
   "expires": "2027-06-01T00:00:00Z",
-  "version_monotonic": 6,
-  "generated_at": "2026-11-30T15:29:07Z",
+  "version_monotonic": 7,
+  "generated_at": "2026-12-01T10:14:08Z",
   "publisher": "Henergy / CU Deploy (DEV)",
   "releases": [
     {
       "app_layout": "d024",
-      "version": "16.0.0-d024.7",
-      "published_at": "2026-11-30T15:29:07Z",
+      "version": "16.0.0-d024.8",
+      "published_at": "2026-12-01T10:14:08Z",
       "image": {
         "ref": "ghcr.io/renlinx-gt/erpnext",
-        "digest": "sha256:141e03698b62398d6a8a0cb04808dfd92b3e8c2ae3473ede9404dc6f55ac00b0"
+        "digest": "sha256:06f2063f610b844a9d30069f271e5305d298fa2075ed6166f439261b3531a159"
       },
       "service_images": {
         "mariadb": {
@@ -42,8 +42,8 @@
         },
         "core_patches": [],
         "attestation": {
-          "tree_hash": "141e03698b62398d6a8a0cb04808dfd92b3e8c2ae3473ede9404dc6f55ac00b0",
-          "build_ref": "ghcr.io/renlinx-gt/erpnext:16-d024-7"
+          "tree_hash": "06f2063f610b844a9d30069f271e5305d298fa2075ed6166f439261b3531a159",
+          "build_ref": "ghcr.io/renlinx-gt/erpnext:16-d024-8"
         }
       },
       "apps": {
@@ -108,18 +108,18 @@
           "commit": "1771d07e04337d083973f518a938b1c60afa25c6"
         },
         "sat_gt": {
-          "version": "0.1.0-d024.7",
-          "commit": "28fd659e63bb323011e67d856e216342a1f245a7",
+          "version": "0.1.0-d024.8",
+          "commit": "ec5e9657d3dd91c781f34d85e8df6a7f81b0a890",
           "repo": "https://github.com/renlinx-gt/sat_gt"
         },
         "fel_gt": {
-          "version": "0.1.0-d024.7",
-          "commit": "f23dfebfb100b9c62e624353e82ccef0b36efcdc",
+          "version": "0.1.0-d024.8",
+          "commit": "a554ad0a44d8033a873e25b8465af1342dfe2e27",
           "repo": "https://github.com/renlinx-gt/fel_gt"
         },
         "erp_core": {
-          "version": "0.1.0-d024.7",
-          "commit": "a1d08edc7c58909c7bfab3db10a685f612f5b256",
+          "version": "0.1.0-d024.8",
+          "commit": "e7feb1bfd66b180c6e95a4916be464985d844e72",
           "repo": "https://github.com/renlinx-gt/erp_core"
         }
       },
@@ -211,12 +211,12 @@
         "min_ram_mb": 4096,
         "min_disk_gb": 20
       },
-      "bundle_sha256": "4c9af73e8dc1e347984619ffe34171022037502563822146f75119544f275a53",
+      "bundle_sha256": "4ecbb4a18e192ad3eb412b78372ec0f932f65596a1b359265a872594c3a704f1",
       "artifacts": [
         {
-          "name": "cu-erp-bundle-16.0.0-d024.7.tar.gz",
-          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/cu-erp-bundle-16.0.0-d024.7.tar.gz",
-          "sha256": "4c9af73e8dc1e347984619ffe34171022037502563822146f75119544f275a53",
+          "name": "cu-erp-bundle-16.0.0-d024.8.tar.gz",
+          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/cu-erp-bundle-16.0.0-d024.8.tar.gz",
+          "sha256": "4ecbb4a18e192ad3eb412b78372ec0f932f65596a1b359265a872594c3a704f1",
           "size_bytes": 3345
         }
       ]
