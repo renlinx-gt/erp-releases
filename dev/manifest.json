@@ -3,14 +3,14 @@
   "channel": "dev",
   "keyid": "erp-lab-2026-01",
   "expires": "2027-06-01T00:00:00Z",
-  "version_monotonic": 9,
-  "generated_at": "2026-12-02T06:25:30Z",
+  "version_monotonic": 10,
+  "generated_at": "2026-12-02T06:36:57Z",
   "publisher": "Henergy / CU Deploy (DEV)",
   "releases": [
     {
       "app_layout": "d024",
       "version": "16.0.0-d024.10",
-      "published_at": "2026-12-02T06:25:30Z",
+      "published_at": "2026-12-02T06:36:57Z",
       "image": {
         "ref": "ghcr.io/renlinx-gt/erpnext",
         "digest": "sha256:d3bb681301b2d020a141e6ae25208dcba331d68f5d1bc1924d2de1529676d20f"
@@ -108,17 +108,17 @@
           "commit": "5a5e4c48e477831d82943ba241e20cc9fb6ce578"
         },
         "sat_gt": {
-          "version": "0.1.0-d024.10",
+          "version": "0.1.0",
           "commit": "aa3b76b5a5827beb1705d2ddabe2877c4ef3890e",
           "repo": "https://github.com/renlinx-gt/sat_gt"
         },
         "fel_gt": {
-          "version": "0.1.0-d024.10",
+          "version": "0.1.0",
           "commit": "0acb8993960f2572a1ff6405d385355adc14a146",
           "repo": "https://github.com/renlinx-gt/fel_gt"
         },
         "erp_core": {
-          "version": "0.1.0-d024.10",
+          "version": "0.1.0",
           "commit": "7481f0e0ee267fcbb315bcb128d4c9e3662ebadc",
           "repo": "https://github.com/renlinx-gt/erp_core"
         }
@@ -317,22 +317,22 @@
           "commit": "99c0c3b2cbd70246ed33295ebe8548e2ddded17d"
         },
         "raven": {
-          "version": "2.6.3",
+          "version": "3.2.0",
           "repo": "https://github.com/The-Commit-Company/raven",
           "commit": "1771d07e04337d083973f518a938b1c60afa25c6"
         },
         "sat_gt": {
-          "version": "0.1.0-d024.9",
+          "version": "0.1.0",
           "commit": "e36aa46a95e1d8894da7976aeee96cb5a4e7b76e",
           "repo": "https://github.com/renlinx-gt/sat_gt"
         },
         "fel_gt": {
-          "version": "0.1.0-d024.9",
+          "version": "0.1.0",
           "commit": "4a40ff02445d2d33da1f1d10a8e0766e0dfbf06d",
           "repo": "https://github.com/renlinx-gt/fel_gt"
         },
         "erp_core": {
-          "version": "0.1.0-d024.9",
+          "version": "0.1.0",
           "commit": "e1d24014d72eec0e8b27b160db483e32cf94f20c",
           "repo": "https://github.com/renlinx-gt/erp_core"
         }
