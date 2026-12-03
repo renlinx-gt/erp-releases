@@ -3,8 +3,8 @@
   "channel": "dev",
   "keyid": "erp-lab-2026-01",
   "expires": "2027-06-01T00:00:00Z",
-  "version_monotonic": 11,
-  "generated_at": "2026-12-03T07:51:29Z",
+  "version_monotonic": 12,
+  "generated_at": "2026-12-03T07:59:45Z",
   "publisher": "Henergy / CU Deploy (DEV)",
   "releases": [
     {
@@ -214,8 +214,8 @@
       "bundle_sha256": "8a05a4ea03ac374b6f66aa320c9caff5b0de590853cecbcc5af08a29524177ae",
       "artifacts": [
         {
-          "name": "erpnext",
-          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erpnext",
+          "name": "erp-bundle-16.0.0-d024.10.tar.gz",
+          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erp-bundle-16.0.0-d024.10.tar.gz",
           "sha256": "8a05a4ea03ac374b6f66aa320c9caff5b0de590853cecbcc5af08a29524177ae",
           "size_bytes": 3348
         }
@@ -224,7 +224,7 @@
     {
       "app_layout": "d024",
       "version": "16.0.0-d024.11",
-      "published_at": "2026-12-03T07:51:29Z",
+      "published_at": "2026-12-03T07:59:45Z",
       "image": {
         "ref": "ghcr.io/renlinx-gt/erpnext",
         "digest": "sha256:7aab4aac841c3d22fb0d84e0099e771d78f414ae883d61ffe105ba787d68a91f"
@@ -430,8 +430,8 @@
       "bundle_sha256": "64761fa50cf1e0717c48eddc2676ba004a4caa900d70e01c9269994c2d646119",
       "artifacts": [
         {
-          "name": "erpnext",
-          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erpnext",
+          "name": "erp-bundle-16.0.0-d024.11.tar.gz",
+          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erp-bundle-16.0.0-d024.11.tar.gz",
           "sha256": "64761fa50cf1e0717c48eddc2676ba004a4caa900d70e01c9269994c2d646119",
           "size_bytes": 3382
         }
