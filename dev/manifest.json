@@ -3,226 +3,10 @@
   "channel": "dev",
   "keyid": "erp-lab-2026-01",
   "expires": "2027-06-01T00:00:00Z",
-  "version_monotonic": 19,
-  "generated_at": "2026-12-12T05:45:01Z",
+  "version_monotonic": 20,
+  "generated_at": "2026-12-12T13:21:50Z",
   "publisher": "Henergy / CU Deploy (DEV)",
   "releases": [
-    {
-      "app_layout": "d024",
-      "version": "16.0.0-d024.16",
-      "published_at": "2026-12-11T00:37:29Z",
-      "image": {
-        "ref": "ghcr.io/renlinx-gt/erpnext",
-        "digest": "sha256:8cacf940eb4d569b4a24863ffc2b4085d80f645390d03bc7fcd784231428ac37"
-      },
-      "service_images": {
-        "mariadb": {
-          "ref": "mariadb:11.8",
-          "digest": "sha256:f16d7a344413e519dff518f27bdb221388f84b0d274c97c4fb5f2cb0dc1b34fa"
-        },
-        "redis": {
-          "ref": "redis:8.6-alpine",
-          "digest": "sha256:ac2da09bc822f325a9f68f533120b86fa39c1b8db46b3aa7c1bbea7fdfd4fcba"
-        },
-        "traefik": {
-          "ref": "traefik:v3.7",
-          "digest": "sha256:0f6150202bc1fed72a7bd2107460eaa510e5b8a905f3fdb5b84f2c8619c33368"
-        }
-      },
-      "upstream": {
-        "frappe": {
-          "repo": "https://github.com/frappe/frappe",
-          "ref": "v16.62.1",
-          "commit": "59e3fe4c221afe216193aadf8346789840a08e9f"
-        },
-        "erpnext": {
-          "repo": "https://github.com/frappe/erpnext",
-          "ref": "v16.62.0",
-          "commit": "76df2a3f07707d8741862b28f2dfa18078763580"
-        },
-        "core_patches": [],
-        "attestation": {
-          "tree_hash": "8cacf940eb4d569b4a24863ffc2b4085d80f645390d03bc7fcd784231428ac37",
-          "build_ref": "ghcr.io/renlinx-gt/erpnext:16-d024-16"
-        }
-      },
-      "apps": {
-        "frappe": {
-          "version": "16.62.1",
-          "repo": "https://github.com/frappe/frappe",
-          "commit": "59e3fe4c221afe216193aadf8346789840a08e9f"
-        },
-        "erpnext": {
-          "version": "16.62.0",
-          "repo": "https://github.com/frappe/erpnext",
-          "commit": "76df2a3f07707d8741862b28f2dfa18078763580"
-        },
-        "hrms": {
-          "version": "16.60.2",
-          "repo": "https://github.com/frappe/hrms",
-          "commit": "81ab63c79fcbc8e0129dd24b9d25c75d9302bafd"
-        },
-        "crm": {
-          "version": "16.5.1",
-          "repo": "https://github.com/frappe/crm",
-          "commit": "111a788146d720f54c53ab311ff7b1d3f32844c1"
-        },
-        "helpdesk": {
-          "version": "16.2.2",
-          "repo": "https://github.com/frappe/helpdesk",
-          "commit": "68d00645de26fa28fdb2e511785be7c1bc0e6a71"
-        },
-        "lms": {
-          "version": "16.6.0",
-          "repo": "https://github.com/frappe/lms",
-          "commit": "5c91ba5af38009382de18768daccd3b428094702"
-        },
-        "wiki": {
-          "version": "3.6.0",
-          "repo": "https://github.com/frappe/wiki",
-          "commit": "333e42f5657bf589d9897151a1e6c0652ff1b2d0"
-        },
-        "builder": {
-          "version": "1.40.1",
-          "repo": "https://github.com/frappe/builder",
-          "commit": "1ecc0a51c50efa68fd5d5c8a2cba5d903f927d30"
-        },
-        "insights": {
-          "version": "3.51.0",
-          "repo": "https://github.com/frappe/insights",
-          "commit": "4684507f5dcba741c6fee74b1477b9c41b0bd0c5"
-        },
-        "payments": {
-          "version": "16.0.2",
-          "repo": "https://github.com/frappe/payments",
-          "commit": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e"
-        },
-        "telephony": {
-          "version": "0.0.1",
-          "repo": "https://github.com/frappe/telephony",
-          "commit": "99c0c3b2cbd70246ed33295ebe8548e2ddded17d",
-          "pinned_dependency_of": "helpdesk",
-          "pinned_reason": "Helpdesk la exige y Frappe no publica versiones de Telephony"
-        },
-        "raven": {
-          "version": "3.2.0",
-          "repo": "https://github.com/The-Commit-Company/raven",
-          "commit": "5a5e4c48e477831d82943ba241e20cc9fb6ce578"
-        },
-        "sat_gt": {
-          "version": "0.5.0",
-          "commit": "cb75b6fd56e4916da44273e3eae0818dc4048826",
-          "repo": "https://github.com/renlinx-gt/sat_gt"
-        },
-        "fel_gt": {
-          "version": "0.2.2",
-          "commit": "366914d9823d166e5a7184aedf2104cb3cc34196",
-          "repo": "https://github.com/renlinx-gt/fel_gt"
-        },
-        "erp_core": {
-          "version": "0.4.0",
-          "commit": "dcad4dc4a223af53577c9662e2588c7c82988e4f",
-          "repo": "https://github.com/renlinx-gt/erp_core"
-        }
-      },
-      "profiles": {
-        "erp_integral": {
-          "label": "ERP Integral D-024",
-          "apps": [
-            "erpnext",
-            "hrms",
-            "crm",
-            "helpdesk",
-            "builder",
-            "insights",
-            "payments",
-            "telephony",
-            "lms",
-            "wiki",
-            "raven",
-            "erp_core",
-            "sat_gt",
-            "fel_gt"
-          ],
-          "install_order": [
-            "erpnext",
-            "hrms",
-            "crm",
-            "helpdesk",
-            "builder",
-            "insights",
-            "payments",
-            "telephony",
-            "lms",
-            "wiki",
-            "raven",
-            "erp_core",
-            "sat_gt",
-            "fel_gt"
-          ],
-          "default_mode": "erp_integral"
-        },
-        "contabilidad_fiscal": {
-          "label": "Contabilidad Fiscal D-024",
-          "apps": [
-            "erpnext",
-            "raven",
-            "erp_core",
-            "sat_gt",
-            "fel_gt"
-          ],
-          "install_order": [
-            "erpnext",
-            "raven",
-            "erp_core",
-            "sat_gt",
-            "fel_gt"
-          ],
-          "default_mode": "contabilidad_fiscal"
-        }
-      },
-      "compatibility": {
-        "upgrade_from": [
-          "16.0.0-d024.15"
-        ],
-        "min_manager_version": "0.3.3",
-        "migration_rules": {
-          "require_test_mirror": true,
-          "require_snapshot_a": true,
-          "require_external_backup": true,
-          "neutralize_test_mirror": true
-        }
-      },
-      "requirements": {
-        "min_ram_mb": 4096,
-        "recommended_ram_mb": 8192,
-        "min_disk_gb": 20,
-        "architectures": [
-          "amd64"
-        ]
-      },
-      "host_requirements": {
-        "os": [
-          "ubuntu"
-        ],
-        "architectures": [
-          "amd64"
-        ],
-        "min_docker_engine": "24.0.0",
-        "min_compose": "2.20.0",
-        "min_ram_mb": 4096,
-        "min_disk_gb": 20
-      },
-      "bundle_sha256": "eee0ed3de18810c95e0479d943cab1f0226c7a7f645de03b091a771eabcfc9d9",
-      "artifacts": [
-        {
-          "name": "erp-bundle-16.0.0-d024.16.tar.gz",
-          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erp-bundle-16.0.0-d024.16.tar.gz",
-          "sha256": "eee0ed3de18810c95e0479d943cab1f0226c7a7f645de03b091a771eabcfc9d9",
-          "size_bytes": 3572
-        }
-      ]
-    },
     {
       "app_layout": "d024",
       "version": "16.0.0-d024.17",
@@ -872,6 +656,224 @@
           "name": "erp-bundle-16.0.0-d024.19.tar.gz",
           "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erp-bundle-16.0.0-d024.19.tar.gz",
           "sha256": "8933d8a405fd8682e5c76155914ca596ff069133758dda30d97da64bac994ee7",
+          "size_bytes": 3572
+        }
+      ]
+    },
+    {
+      "app_layout": "d024",
+      "version": "16.0.0-d024.20",
+      "published_at": "2026-12-12T13:21:50Z",
+      "image": {
+        "ref": "ghcr.io/renlinx-gt/erpnext",
+        "digest": "sha256:80b77a3e4fa959df8a18e867806d9dacb2116e894a59e0e282a73ed314a46a79"
+      },
+      "service_images": {
+        "mariadb": {
+          "ref": "mariadb:11.8",
+          "digest": "sha256:f16d7a344413e519dff518f27bdb221388f84b0d274c97c4fb5f2cb0dc1b34fa"
+        },
+        "redis": {
+          "ref": "redis:8.6-alpine",
+          "digest": "sha256:ac2da09bc822f325a9f68f533120b86fa39c1b8db46b3aa7c1bbea7fdfd4fcba"
+        },
+        "traefik": {
+          "ref": "traefik:v3.7",
+          "digest": "sha256:0f6150202bc1fed72a7bd2107460eaa510e5b8a905f3fdb5b84f2c8619c33368"
+        }
+      },
+      "upstream": {
+        "frappe": {
+          "repo": "https://github.com/frappe/frappe",
+          "ref": "v16.62.1",
+          "commit": "59e3fe4c221afe216193aadf8346789840a08e9f"
+        },
+        "erpnext": {
+          "repo": "https://github.com/frappe/erpnext",
+          "ref": "v16.62.0",
+          "commit": "76df2a3f07707d8741862b28f2dfa18078763580"
+        },
+        "core_patches": [],
+        "attestation": {
+          "tree_hash": "80b77a3e4fa959df8a18e867806d9dacb2116e894a59e0e282a73ed314a46a79",
+          "build_ref": "ghcr.io/renlinx-gt/erpnext:16-d024-20"
+        }
+      },
+      "apps": {
+        "frappe": {
+          "version": "16.62.1",
+          "repo": "https://github.com/frappe/frappe",
+          "commit": "59e3fe4c221afe216193aadf8346789840a08e9f"
+        },
+        "erpnext": {
+          "version": "16.62.0",
+          "repo": "https://github.com/frappe/erpnext",
+          "commit": "76df2a3f07707d8741862b28f2dfa18078763580"
+        },
+        "hrms": {
+          "version": "16.60.2",
+          "repo": "https://github.com/frappe/hrms",
+          "commit": "81ab63c79fcbc8e0129dd24b9d25c75d9302bafd"
+        },
+        "crm": {
+          "version": "16.5.1",
+          "repo": "https://github.com/frappe/crm",
+          "commit": "111a788146d720f54c53ab311ff7b1d3f32844c1"
+        },
+        "helpdesk": {
+          "version": "16.2.2",
+          "repo": "https://github.com/frappe/helpdesk",
+          "commit": "68d00645de26fa28fdb2e511785be7c1bc0e6a71"
+        },
+        "lms": {
+          "version": "16.6.0",
+          "repo": "https://github.com/frappe/lms",
+          "commit": "5c91ba5af38009382de18768daccd3b428094702"
+        },
+        "wiki": {
+          "version": "3.6.0",
+          "repo": "https://github.com/frappe/wiki",
+          "commit": "333e42f5657bf589d9897151a1e6c0652ff1b2d0"
+        },
+        "builder": {
+          "version": "1.40.1",
+          "repo": "https://github.com/frappe/builder",
+          "commit": "1ecc0a51c50efa68fd5d5c8a2cba5d903f927d30"
+        },
+        "insights": {
+          "version": "3.51.0",
+          "repo": "https://github.com/frappe/insights",
+          "commit": "4684507f5dcba741c6fee74b1477b9c41b0bd0c5"
+        },
+        "payments": {
+          "version": "16.0.2",
+          "repo": "https://github.com/frappe/payments",
+          "commit": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e"
+        },
+        "telephony": {
+          "version": "0.0.1",
+          "repo": "https://github.com/frappe/telephony",
+          "commit": "99c0c3b2cbd70246ed33295ebe8548e2ddded17d",
+          "pinned_dependency_of": "helpdesk",
+          "pinned_reason": "Helpdesk la exige y Frappe no publica versiones de Telephony"
+        },
+        "raven": {
+          "version": "3.2.0",
+          "repo": "https://github.com/The-Commit-Company/raven",
+          "commit": "5a5e4c48e477831d82943ba241e20cc9fb6ce578"
+        },
+        "sat_gt": {
+          "version": "0.6.1",
+          "commit": "1b4d6ae2c2a8ee1a14085b3f19442a428c233635",
+          "repo": "https://github.com/renlinx-gt/sat_gt"
+        },
+        "fel_gt": {
+          "version": "0.3.0",
+          "commit": "93629e73a2259757339848bc1a99b383f1605129",
+          "repo": "https://github.com/renlinx-gt/fel_gt"
+        },
+        "erp_core": {
+          "version": "0.5.2",
+          "commit": "11831e3165776d5d6f031017367b58810317b81b",
+          "repo": "https://github.com/renlinx-gt/erp_core"
+        }
+      },
+      "profiles": {
+        "erp_integral": {
+          "label": "ERP Integral D-024",
+          "apps": [
+            "erpnext",
+            "hrms",
+            "crm",
+            "helpdesk",
+            "builder",
+            "insights",
+            "payments",
+            "telephony",
+            "lms",
+            "wiki",
+            "raven",
+            "erp_core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "install_order": [
+            "erpnext",
+            "hrms",
+            "crm",
+            "helpdesk",
+            "builder",
+            "insights",
+            "payments",
+            "telephony",
+            "lms",
+            "wiki",
+            "raven",
+            "erp_core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "default_mode": "erp_integral"
+        },
+        "contabilidad_fiscal": {
+          "label": "Contabilidad Fiscal D-024",
+          "apps": [
+            "erpnext",
+            "raven",
+            "erp_core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "install_order": [
+            "erpnext",
+            "raven",
+            "erp_core",
+            "sat_gt",
+            "fel_gt"
+          ],
+          "default_mode": "contabilidad_fiscal"
+        }
+      },
+      "compatibility": {
+        "upgrade_from": [
+          "16.0.0-d024.17",
+          "16.0.0-d024.18",
+          "16.0.0-d024.19"
+        ],
+        "min_manager_version": "0.3.3",
+        "migration_rules": {
+          "require_test_mirror": true,
+          "require_snapshot_a": true,
+          "require_external_backup": true,
+          "neutralize_test_mirror": true
+        }
+      },
+      "requirements": {
+        "min_ram_mb": 4096,
+        "recommended_ram_mb": 8192,
+        "min_disk_gb": 20,
+        "architectures": [
+          "amd64"
+        ]
+      },
+      "host_requirements": {
+        "os": [
+          "ubuntu"
+        ],
+        "architectures": [
+          "amd64"
+        ],
+        "min_docker_engine": "24.0.0",
+        "min_compose": "2.20.0",
+        "min_ram_mb": 4096,
+        "min_disk_gb": 20
+      },
+      "bundle_sha256": "641b93696138c2aecd2bf56c4e46b6e3a6d70dd70f3fe44a997b5a4dd92b4027",
+      "artifacts": [
+        {
+          "name": "erp-bundle-16.0.0-d024.20.tar.gz",
+          "url": "https://raw.githubusercontent.com/renlinx-gt/erp-releases/main/dev/erp-bundle-16.0.0-d024.20.tar.gz",
+          "sha256": "641b93696138c2aecd2bf56c4e46b6e3a6d70dd70f3fe44a997b5a4dd92b4027",
           "size_bytes": 3572
         }
       ]
